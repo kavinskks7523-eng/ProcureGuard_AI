@@ -1,0 +1,52 @@
+po_id,product,quantity,unit_price,department,approval_date,category,product_id
+EX-FPO-001,Example Copier Paper,30,6.55,Operations,2025-12-31,Office Supplies,EX-FP-1
+EX-FPO-002,Example Laptop,9,963.67,IT,2026-01-08,IT Equipment,EX-FP-2
+EX-FPO-003,Example Safety Helmet,11,18.48,Operations,2026-01-16,Safety,EX-FP-3
+EX-FPO-004,Example Toner Cartridge,23,61.52,IT,2026-01-24,Office Supplies,EX-FP-4
+EX-FPO-005,Example Desk Chair,23,136.66,Operations,2026-02-01,Furniture,EX-FP-5
+EX-FPO-006,Example Copier Paper,25,6.39,IT,2026-02-11,Office Supplies,EX-FP-1
+EX-FPO-007,Example Laptop,32,970.95,Operations,2026-02-18,IT Equipment,EX-FP-2
+EX-FPO-008,Example Safety Helmet,16,18.32,IT,2026-02-25,Safety,EX-FP-3
+EX-FPO-009,Example Toner Cartridge,16,61.79,Operations,2026-03-05,Office Supplies,EX-FP-4
+EX-FPO-010,Example Desk Chair,21,135.84,IT,2026-03-13,Furniture,EX-FP-5
+EX-FPO-011,Example Copier Paper,28,6.37,Operations,2026-03-21,Office Supplies,EX-FP-1
+EX-FPO-012,Example Laptop,21,971.44,IT,2026-03-29,IT Equipment,EX-FP-2
+EX-FPO-013,Example Safety Helmet,32,17.67,Operations,2026-04-08,Safety,EX-FP-3
+EX-FPO-014,Example Toner Cartridge,18,61.48,IT,2026-04-15,Office Supplies,EX-FP-4
+EX-FPO-015,Example Desk Chair,27,136.35,Operations,2026-04-22,Furniture,EX-FP-5
+EX-FPO-016,Example Copier Paper,29,6.31,IT,2026-04-30,Office Supplies,EX-FP-1
+EX-FPO-017,Example Laptop,27,941.76,Operations,2026-05-08,IT Equipment,EX-FP-2
+EX-FPO-018,Example Safety Helmet,38,17.8,IT,2026-05-16,Safety,EX-FP-3
+EX-FPO-019,Example Toner Cartridge,24,60.8,Operations,2026-05-24,Office Supplies,EX-FP-4
+EX-FPO-020,Example Desk Chair,33,138.8,IT,2026-06-03,Furniture,EX-FP-5
+EX-FPO-021,Example Copier Paper,31,6.61,Operations,2026-06-10,Office Supplies,EX-FP-1
+EX-FPO-022,Example Laptop,36,969.45,IT,2026-06-17,IT Equipment,EX-FP-2
+EX-FPO-023,Example Safety Helmet,20,17.66,Operations,2026-06-25,Safety,EX-FP-3
+EX-FPO-024,Example Toner Cartridge,37,61.06,IT,2026-07-03,Office Supplies,EX-FP-4
+EX-FPO-025,Example Desk Chair,24,138.78,Operations,2026-07-11,Furniture,EX-FP-5
+EX-FPO-026,Example Copier Paper,31,6.54,IT,2026-07-19,Office Supplies,EX-FP-1
+EX-FPO-027,Example Laptop,13,946.18,Operations,2026-07-29,IT Equipment,EX-FP-2
+EX-FPO-028,Example Safety Helmet,31,18.01,IT,2026-08-05,Safety,EX-FP-3
+EX-FPO-029,Example Toner Cartridge,13,61.17,Operations,2026-08-12,Office Supplies,EX-FP-4
+EX-FPO-030,Example Desk Chair,19,138.46,IT,2026-08-20,Furniture,EX-FP-5
+EX-FPO-031,Example Copier Paper,20,6.5,Operations,2026-09-30,Office Supplies,EX-FP-1
+EX-FPO-032,Example Laptop,3,950.0,IT,2026-10-02,IT Equipment,EX-FP-2
+EX-FPO-033,Example Toner Cartridge,20,105.4,Operations,2026-10-09,Office Supplies,EX-FP-4
+EX-FPO-034,Example Facility Service 1,1,4300.0,Facilities,2026-10-14,Services,EX-FP-90
+EX-FPO-035,Example Facility Service 2,1,4300.0,Facilities,2026-10-16,Services,EX-FP-91
+EX-FPO-036,Example Facility Service 3,1,4300.0,Facilities,2026-10-18,Services,EX-FP-92
+EX-FPO-037,Example Consulting Block 1,1,2000.0,Finance,2026-02-26,Services,EX-FP-80
+EX-FPO-038,Example Consulting Block 2,1,5000.0,Finance,2026-04-07,Services,EX-FP-81
+EX-FPO-039,Example Consulting Block 3,1,3000.0,Finance,2026-05-17,Services,EX-FP-82
+EX-FPO-040,Example Consulting Block 4,1,1000.0,Finance,2026-06-26,Services,EX-FP-83
+EX-FPO-041,Example Desk Chair,10,140.0,Operations,2026-06-05,Furniture,EX-FP-5
+EX-FPO-042,Example Desk Chair,12,140.0,Operations,2026-06-26,Furniture,EX-FP-5
+EX-FPO-043,Example Safety Helmet,40,18.0,Operations,2026-01-28,Safety,EX-FP-3
+EX-FPO-044,Example Safety Helmet,10,18.0,Operations,2026-04-29,Safety,EX-FP-3
+EX-FPO-045,Example Safety Helmet,11,18.0,Operations,2026-04-30,Safety,EX-FP-3
+EX-FPO-046,Example Safety Helmet,12,18.0,Operations,2026-05-01,Safety,EX-FP-3
+EX-FPO-047,Example Safety Helmet,13,18.0,Operations,2026-05-03,Safety,EX-FP-3
+EX-FPO-048,Example Safety Helmet,14,18.0,Operations,2026-05-04,Safety,EX-FP-3
+EX-FPO-049,Example Safety Helmet,15,18.0,Operations,2026-04-01,Safety,EX-FP-3
+EX-FPO-050,Example Safety Helmet,16,18.0,Operations,2026-04-15,Safety,EX-FP-3
+EX-FPO-051,Example Laptop,120,960.0,IT,2026-09-09,IT Equipment,EX-FP-2

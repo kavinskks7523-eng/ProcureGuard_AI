@@ -1,0 +1,9 @@
+supplier_id,supplier_name,registration_number,address,bank_name,bank_account_number,bank_code,contact_person,contact_email,contact_phone
+EX-FS-01,Example Fraud-Test Supplier 1,REG-FEX-01,"1 Test Lane, Sampletown",Example Bank,EXFBANK0000000001,EXB0000001,Example Contact 1,billing1@example-fs1.example,+1 555 020 0001
+EX-FS-02,Example Fraud-Test Supplier 2,REG-FEX-02,"2 Test Lane, Sampletown",Example Bank,EXFBANK0000000002,EXB0000001,Example Contact 2,billing2@example-fs2.example,+1 555 020 0002
+EX-FS-03,Example Fraud-Test Supplier 3,REG-FEX-03,"3 Test Lane, Sampletown",Example Bank,EXFBANK0000000003,EXB0000001,Example Contact 3,billing3@example-fs3.example,+1 555 020 0003
+EX-FS-04,Example Fraud-Test Supplier 4,REG-FEX-04,"4 Test Lane, Sampletown",Example Bank,EXFBANK0000000004,EXB0000001,Example Contact 4,billing4@example-fs4.example,+1 555 020 0004
+EX-FS-05,Example Fraud-Test Supplier 5,REG-FEX-05,"5 Test Lane, Sampletown",Example Bank,EXFBANK0000000005,EXB0000001,Example Contact 5,billing5@example-fs5.example,+1 555 020 0005
+EX-FS-06,Example Fraud-Test Supplier 6,REG-FEX-06,"6 Test Lane, Sampletown",Example Bank,EXFBANK0000000006,EXB0000001,Example Contact 6,billing6@example-fs6.example,+1 555 020 0005
+EX-FS-07,Example Fraud-Test Supplier 7,REG-FEX-07,"7 Test Lane, Sampletown",Example Bank,EXFBANK0000000007,EXB0000001,Example Contact 7,billing7@example-fs7.example,+1 555 020 0007
+EX-FS-08,Example Fraud-Test Supplier 8,REG-FEX-08,"8 Test Lane, Sampletown",Example Bank,EXFBANK0000000007,EXB0000001,Example Contact 8,billing7@example-fs7.example,+1 555 020 0008

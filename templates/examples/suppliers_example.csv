@@ -1,0 +1,6 @@
+supplier_id,supplier_name,registration_number,address,bank_name,bank_account_number,bank_code,contact_person,contact_email,contact_phone
+EX-SUP-001,Example Supplier One Ltd,REG-EXAMPLE-001,"1 Example Street, Sampletown",Example Bank,EXBANK0000000001,EXB0000001,Example Contact A,accounts@example-supplier-one.example,+1 555 010 0101
+EX-SUP-002,Example Supplier Two Pvt Ltd,REG-EXAMPLE-002,"2 Sample Road, Testville",Example Bank,EXBANK0000000002,EXB0000001,Example Contact B,billing@example-supplier-two.example,+1 555 010 0102
+EX-SUP-003,Example Supplier Three LLC,REG-EXAMPLE-003,"3 Placeholder Avenue, Demoburg",Sample Credit Union,SCUBANK000000003,SCU0000002,Example Contact C,finance@example-supplier-three.example,+1 555 010 0103
+EX-SUP-004,Example Supplier Four Inc,REG-EXAMPLE-004,"4 Fictional Lane, Mockton",Sample Credit Union,SCUBANK000000004,SCU0000002,Example Contact D,ar@example-supplier-four.example,+1 555 010 0104
+EX-SUP-005,Example Supplier Five Co,REG-EXAMPLE-005,"5 Imaginary Close, Faketon",Example Bank,EXBANK0000000005,,Example Contact E,pay@example-supplier-five.example,+1 555 010 0105

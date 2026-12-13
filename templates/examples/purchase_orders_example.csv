@@ -1,0 +1,11 @@
+po_id,product,quantity,unit_price,department,approval_date,category,product_id,supplier_id
+EX-PO-001,Example Copier Paper,100,6.5,Operations,2026-01-15,Office Supplies,EX-PROD-001,EX-SUP-001
+EX-PO-002,Example Laptop,5,950.0,IT,2026-01-22,IT Equipment,EX-PROD-002,EX-SUP-002
+EX-PO-003,Example Office Chair,12,180.0,Facilities,2026-02-03,Furniture,EX-PROD-003,EX-SUP-003
+EX-PO-004,Example Safety Helmet,40,22.0,Operations,2026-02-18,Safety Gear,EX-PROD-004,EX-SUP-004
+EX-PO-005,Example Network Switch,3,340.0,IT,2026-03-05,IT Equipment,EX-PROD-005,EX-SUP-002
+EX-PO-006,Example Cleaning Solvent,20,75.0,Facilities,2026-03-19,Chemicals,EX-PROD-006,EX-SUP-005
+EX-PO-007,Example Cable Drum,6,260.0,Engineering,2026-04-07,Electrical,EX-PROD-007,EX-SUP-001
+EX-PO-008,Example Cardboard Boxes,50,48.0,Operations,2026-05-12,Packaging,EX-PROD-008,EX-SUP-003
+EX-PO-009,Example Hand Tool Set,8,110.0,Engineering,2026-06-02,Tools,EX-PROD-009,EX-SUP-004
+EX-PO-010,Example Standing Desk,4,420.0,HR,2026-07-14,Furniture,EX-PROD-010,EX-SUP-005

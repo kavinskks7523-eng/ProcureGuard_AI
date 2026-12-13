@@ -1,0 +1,30 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+.pytest_cache/
+models/*.joblib
+models/*.json
+
+# Environment and secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+.venv-1/
+
+# Database and data files
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Unnecessary files
+requirements.zip

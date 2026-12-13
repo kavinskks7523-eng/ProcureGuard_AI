@@ -1,0 +1,12 @@
+po_id,product,quantity,unit_price,department,approval_date,category,product_id
+EX-PO-101,Example Copier Paper,120,6.6,Operations,2026-02-10,Office Supplies,EX-PROD-001
+EX-PO-102,Example Copier Paper,100,6.45,Operations,2026-03-18,Office Supplies,EX-PROD-001
+EX-PO-103,Example Copier Paper,150,6.7,Operations,2026-05-06,Office Supplies,EX-PROD-001
+EX-PO-104,Example Copier Paper,100,9.8,Operations,2026-08-12,Office Supplies,EX-PROD-001
+EX-PO-105,Example Copier Paper,110,6.55,Operations,2026-10-20,Office Supplies,EX-PROD-001
+EX-PO-106,Example Laptop,4,965.0,IT,2026-04-14,IT Equipment,EX-PROD-002
+EX-PO-107,Example Laptop,6,940.0,IT,2026-07-09,IT Equipment,EX-PROD-002
+EX-PO-108,Example Laptop,5,1180.0,IT,2026-09-23,IT Equipment,EX-PROD-002
+EX-PO-109,Example Safety Helmet,60,21.5,Operations,2026-05-30,Safety Gear,EX-PROD-004
+EX-PO-110,Example Safety Helmet,50,14.0,Operations,2026-09-02,Safety Gear,EX-PROD-004
+EX-PO-111,Example Hand Tool Set,10,112.0,Engineering,2026-10-05,Tools,EX-PROD-009
