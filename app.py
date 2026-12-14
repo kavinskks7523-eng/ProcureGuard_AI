@@ -1,3 +1,10 @@
+
+import os
+import streamlit as st
+
+for key in ("ADMIN_USERNAME", "ADMIN_EMAIL", "ADMIN_PASSWORD"):
+    if key in st.secrets:
+        os.environ[key] = str(st.secrets[key])
 """ProcureGuard AI - application entry point and router."""
 import streamlit as st
 
